@@ -1,12 +1,12 @@
 # caso-marketing-meli
 
-## 📌 Descripción del caso
+##  Descripción del caso
 
 Análisis de las campañas de **canales propios (Email / Push / SMS)** ejecutadas durante el **Q1** para **Mercado Libre**.
 
 El objetivo es evaluar el desempeño de cada canal, identificar oportunidades de optimización y generar recomendaciones accionables a partir de las métricas de envío, entrega, apertura, clics y conversión.
 
-## 📁 Estructura del repositorio
+## Estructura del repositorio
 
 ```
 caso-marketing-meli/
@@ -25,7 +25,7 @@ caso-marketing-meli/
 
 > Nota: los archivos `.xlsx` dentro de `data/raw/` y `data/clean/` están excluidos del control de versiones (ver `.gitignore`).
 
-## ✅ Mapa de entregables del caso
+##  Mapa de entregables del caso
 
 | Requerimiento del caso | Dónde está |
 |---|---|
@@ -37,7 +37,7 @@ caso-marketing-meli/
 | Queries / scripts | `queries/metricas.sql` y el propio notebook |
 | Documentación del uso de IA generativa | `entregable/uso_ia_generativa.md` |
 
-## ▶️ Cómo correr el notebook
+## Cómo correr el notebook
 
 1. **Clonar el repositorio**
 
